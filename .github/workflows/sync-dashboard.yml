@@ -9,8 +9,8 @@ on:
         required: false
         default: "4"
 
-  # ── Tự động mỗi ngày đồng bộ 2 lần ──
-    schedule:
+  # Tự động mỗi ngày đồng bộ 2 lần
+  schedule:
     - cron: "0 5 * * *"
     - cron: "0 11 * * *"
 
