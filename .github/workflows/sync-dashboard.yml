@@ -9,9 +9,10 @@ on:
         required: false
         default: "4"
 
-  # ── Tự động mỗi thứ Hai 8:00 SA giờ Việt Nam (UTC+7 = 01:00 UTC) ──
-  schedule:
-    - cron: "0 1 * * 1"
+  # ── Tự động mỗi ngày đồng bộ 2 lần ──
+    schedule:
+    - cron: "0 5 * * *"
+    - cron: "0 11 * * *"
 
 permissions:
   contents: write   # Cho phép workflow push commit vào repo
