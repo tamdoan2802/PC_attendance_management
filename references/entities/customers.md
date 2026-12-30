@@ -91,7 +91,6 @@
 |Craig Drakeford|General Manager|`craig.drakeford@bulkgroup.com.au`|
 |Richy Tongpao|Representative|`richy.tongpao@bulkgroup.com.au`|
 |Ryan|Representative|`ryan@bulkgroup.com.au`|
-|Darius Cezar|Staff|`darius@bulkgroup.com.au`|
 |Leigh Armstrong| Staff |`leigh@bulkgroup.com.au`|
 ---
 

@@ -34,8 +34,8 @@
 |`MTVN-HCM0026`|Trần Minh Thi|**Thi Tran**||Male|Ho Chi Minh|thi.tran@myteamsolution.com.vn||Resigned|Drafting Specialist|AutoCAD, Revit|
 |`MTVN-HCM0027`|Hoàng Ngọc Phương Thanh|**Thanh Hoang**|07/08/1997|Female|Ho Chi Minh|thanh.hoang@myteamsolution.com.vn||Active|Estimator|AutoCAD, Revit|
 |`MTVN-HCM0028`|Cao Lý Hồng Nhiên|**Nhien Cao**|29/10/1998|Female|Ho Chi Minh|nhien.cao@myteamsolution.com.vn||Active|Drafter|AutoCAD, Revit|
-|`MTVN-HCM0029`|Lê Hải Nam|**Nam Le**|21/02/1997|Male|Ho Chi Minh|nam.le@myteamsolution.com.vn||Probation|Drafting Specialist|AutoCAD, Revit|
-|`MTVN-HCM0030`|Nguyễn Phước Hoàng|**Hoang Nguyen**|29/01/1992|Male|Ho Chi Minh|hoang.nguyen@myteamsolution.com.vn||Probation|Structural Drafting Specialist|AutoCAD, Revit|
+|`MTVN-HCM0029`|Lê Hải Nam|**Nam Le**|21/02/1997|Male|Ho Chi Minh|nam.le@myteamsolution.com.vn||Active|Drafting Specialist|AutoCAD, Revit|
+|`MTVN-HCM0030`|Nguyễn Phước Hoàng|**Hoang Nguyen**|29/01/1992|Male|Ho Chi Minh|hoang.nguyen@myteamsolution.com.vn||Active|Structural Drafting Specialist|AutoCAD, Revit|
 |`MTVN0001`|Huỳnh Thị Bích Trâm|**Tram Huynh**|12/08/1997|Female|Da Nang|Tram.Huynh@myteamsolution.com.vn|01/02/2024|Active|Estimator/ Designer|PlanSwift, Bluebeam, Excel|
 |`MTVN0004`|Trần Khánh Hưng|**Hung Tran**|14/10/1993|Male|Da Nang|Hung.Tran@myteamsolution.com.vn|01/02/2024|Active|Senior Drafts Person|AutoCAD, Revit|
 |`MTVN0008`|Trà Minh Quang|**Quang Tra**|28/10/1994|Male|Da Nang|Quang.Tra@myteamsolution.com.vn|01/02/2024|Active|Team Leader|AutoCAD, Revit|
@@ -108,10 +108,13 @@
 |`MTVN0100`|Trần Nam Huy|**Huy Tran**|23/02/2004|Male|Da Nang|huy.tran@myteamsolution.com.vn||Active|Administrator|Excel, MS Office|
 |`MTVN0101`|Lê Thành Vinh|**Vinh Le**|24/10/2003|Male|Da Nang|vinh.le@myteamsolution.com.vn||Probation|Drafting Specialist|AutoCAD, Revit|
 |`MTVN0102`|Huỳnh Thế Lực|**Luc Huynh**|09/01/2003|Male|Da Nang|luc.huynh@myteamsolution.com.vn||Probation|Drafting Specialist|AutoCAD, Revit|
+|`MTVN0103`|Lê Thị Mỹ Hạnh|**Hanh Le**|23/05/2001|Female|Da Nang|hanh.le@myteamsolution.com.vn||Probation|Estimator/ Designer|PlanSwift, Bluebeam, Excel|
 |`MTVN-QT0001`|Mai Chiếm Dương|**Duong Mai**|15/03/2004|Male|Quang Tri|duong.mai@myteamsolution.com.vn||Probation|Estimator|MiTek, AutoCAD|
 |`MTVN-QT0002`|Hoàng Mai Thy|**Thy Hoang**|27/12/2003|Female|Quang Tri|thy.hoang@myteamsolution.com.vn||Probation|Account Officer|Excel, ERP/Accounting Software|
 |`MTVN-QT0003`|Nguyễn Quang Hùng|**Hung2 Nguyen**|18/08/1993|Male|Quang Tri|hung2.nguyen@myteamsolution.com.vn||Probation|Estimator|MiTek, AutoCAD|
 |`MTVN-QT0004`|Nguyễn Thị Thảo Ngọc|**Ngoc Nguyen**|10/06/2004|Female|Quang Tri|ngoc.nguyen@myteamsolution.com.vn||Probation|Branch Support|Excel, WMS/CRM|
+|`MTVN-QT0005`|Võ Bình Minh|**Minh Vo**|12/10/2004|Male|Quang Tri|minh.vo@myteamsolution.com.vn||Probation|Estimator/ Designer|PlanSwift, Bluebeam, Excel|
+|`MTVN-QT0006`|Đoàn Minh Đăng|**Dang Doan**|02/05/2004|Male|Quang Tri|dang.doan@myteamsolution.com.vn||Probation|Estimator/ Designer|PlanSwift, Bluebeam, Excel|
 
 
 

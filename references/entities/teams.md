@@ -90,7 +90,7 @@
 
 
 * **Team Leader:** Thanh Nguyen
-* **Total Members:** 7
+* **Total Members:** 8
 
 
 
@@ -105,6 +105,7 @@
 |MTVN0033|**Trang Dang**|
 |MTVN0034|**Thuy2 Tran**|
 |MTVN0041|**Huy Huynh**|
+|MTVN0103|**Hanh Le**|
 
 ---
 
@@ -234,7 +235,7 @@
 
 
 * **Team Leader:** Hao Pham Thai (Operations Manager HCM), Hung Nguyen (Team Leader), Hoc Nguyen (Team Leader)
-* **Total Members:** 18
+* **Total Members:** 19
 
 
 
@@ -259,6 +260,8 @@
 |MTVN0053|**Ngan Tran**|
 |MTVN0095|**Phuoc Le**|
 |MTVN0096|**Thao2 Le**|
+|MTVN-QT0005|**Minh Vo**|
+|MTVN-QT0006|**Dang Doan**|
 
 
 
